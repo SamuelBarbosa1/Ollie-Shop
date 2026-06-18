@@ -1,0 +1,725 @@
+
+===========================================================
+  OLLIE SHOP — PRODUTOS, DESCRIÇÕES E PREÇOS SUGERIDOS
+===========================================================
+
+Abaixo estão sugestões de produtos para cada categoria da loja,
+com nome, marca, preço, preço original, desconto, descrição e
+especificações. Use estes dados para popular o db.json via painel admin.
+
+-----------------------------------------------------------
+CATEGORIA: airpodes — "Fones Wireless"
+-----------------------------------------------------------
+
+[1] Apple AirPods Pro (2ª Geração)
+  Marca: Apple
+  Preço: R$ 1.899,90
+  Preço Original: R$ 2.299,00
+  Desconto: 17%
+  Stock: 30
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 1248 | SalesCount: 890
+  Descrição:
+    Cancele o ruído ao seu redor e mergulhe no som. Os AirPods Pro de 2ª
+    geração oferecem Cancelamento Ativo de Ruído até 2x mais poderoso,
+    Áudio Adaptativo inteligente e som personalizado com chip H2 da Apple.
+    Resistência à água e ao suor IPX4, case com carregamento MagSafe e
+    bateria de até 6h no fone + 24h com o estojo.
+  Especificações:
+    Chip: Apple H2
+    Cancelamento de Ruído: Sim (ANC Adaptativo)
+    Resistência: IPX4
+    Bateria (fone): até 6 horas
+    Bateria (total c/ case): até 30 horas
+    Conectividade: Bluetooth 5.3
+    Compatibilidade: iPhone / iPad / Mac
+
+[2] Samsung Galaxy Buds2 Pro
+  Marca: Samsung
+  Preço: R$ 1.299,90
+  Preço Original: R$ 1.599,00
+  Desconto: 19%
+  Stock: 25
+  Featured: false
+  FlashDeal: true
+  Rating: 4.7 | RatingCount: 632 | SalesCount: 410
+  Descrição:
+    Ouça o que importa. Os Galaxy Buds2 Pro entregam som Hi-Fi de 24 bits,
+    Cancelamento Ativo de Ruído aprimorado e modo de som ambiente inteligente.
+    Design ergonômico e leve (5,5g por fone), resistência IPX7 e integração
+    total com dispositivos Galaxy. Áudio tridimensional 360° para uma
+    experiência imersiva única.
+  Especificações:
+    Driver: 10mm woofer + 5.3mm tweeter
+    Cancelamento de Ruído: Sim (ANC + Modo Ambiente)
+    Resistência: IPX7
+    Bateria (fone): até 5 horas (ANC ativo) / 8h (sem ANC)
+    Bateria (total c/ case): até 29 horas
+    Conectividade: Bluetooth 5.3
+
+[3] JBL Tune 710BT
+  Marca: JBL
+  Preço: R$ 449,90
+  Preço Original: R$ 599,00
+  Desconto: 25%
+  Stock: 50
+  Featured: false
+  FlashDeal: false
+  Rating: 4.5 | RatingCount: 314 | SalesCount: 220
+  Descrição:
+    Som poderoso JBL Pure Bass sem fio com até 45 horas de bateria. O JBL
+    Tune 710BT é o fone over-ear perfeito para quem quer qualidade premium
+    sem abrir mão do conforto. Dobrável, leve e com drivers de 40mm,
+    entrega graves profundos e médios equilibrados. Inclui microfone integrado
+    e suporte a chamadas hands-free.
+  Especificações:
+    Driver: 40mm
+    Tipo: Over-ear
+    Bateria: até 45 horas
+    Carregamento: USB-C
+    Conectividade: Bluetooth 5.0
+    Microfone: Sim (hands-free)
+
+-----------------------------------------------------------
+CATEGORIA: camera — "Câmeras"
+-----------------------------------------------------------
+
+[4] Sony ZV-E10 Mirrorless
+  Marca: Sony
+  Preço: R$ 3.899,90
+  Preço Original: R$ 4.499,00
+  Desconto: 13%
+  Stock: 12
+  Featured: true
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 287 | SalesCount: 145
+  Descrição:
+    A câmera ideal para criadores de conteúdo e vloggers. A Sony ZV-E10
+    combina sensor APS-C de 24.2MP com lente intercambiável (montura E),
+    vídeo 4K, tela articulada touchscreen e microfone direcional embutido.
+    Modo bokeh com um toque para desfoque profissional e Rastreamento de
+    Foco automático por IA para manter seu rosto sempre nítido.
+  Especificações:
+    Sensor: APS-C CMOS 24.2MP
+    Vídeo: 4K 30fps / Full HD 120fps
+    Tela: 3" LCD articulável
+    Lentes: Montura Sony E
+    Estabilização: Eletrônica (EIS)
+    Bateria: NP-FW50 (aprox. 440 fotos)
+    Conectividade: Wi-Fi, Bluetooth, USB-C
+
+[5] Canon EOS Rebel SL3
+  Marca: Canon
+  Preço: R$ 5.299,90
+  Preço Original: R$ 6.099,00
+  Desconto: 13%
+  Stock: 8
+  Featured: false
+  FlashDeal: false
+  Rating: 4.7 | RatingCount: 198 | SalesCount: 97
+  Descrição:
+    A DSLR mais leve e compacta da Canon. A Rebel SL3 combina sensor CMOS
+    de 24.1MP com processador DIGIC 8, vídeo 4K e tela touchscreen articulável.
+    Perfeita para iniciantes e entusiastas, com guia visual de ajuda integrado
+    e modo criativo. Captura momentos com velocidade de 5fps e sistema de foco
+    automático Dual Pixel AF.
+  Especificações:
+    Sensor: APS-C CMOS 24.1MP
+    Processador: DIGIC 8
+    Vídeo: 4K 25fps / Full HD 60fps
+    Tela: 3" touchscreen articulável
+    ISO: 100 – 25600
+    Velocidade: 5fps
+    Bateria: LP-E17 (aprox. 1.070 fotos)
+
+-----------------------------------------------------------
+CATEGORIA: earphones — "Fones com Fio"
+-----------------------------------------------------------
+
+[6] Sennheiser HD 560S
+  Marca: Sennheiser
+  Preço: R$ 1.149,90
+  Preço Original: R$ 1.399,00
+  Desconto: 18%
+  Stock: 20
+  Featured: false
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 425 | SalesCount: 210
+  Descrição:
+    Referência em áudio aberto para audiophiles e produtores musicais. O HD 560S
+    da Sennheiser oferece resposta de frequência de 6Hz a 38kHz, distorção
+    ultra-baixa e design aberto que cria um palco sonoro amplo e natural.
+    Confortável para longos períodos de uso, com almofadas de veludo e headband
+    ajustável. Cabo destacável de 3m com conector de 6.3mm.
+  Especificações:
+    Tipo: Over-ear aberto
+    Driver: 38mm (dinâmico)
+    Resposta de Frequência: 6Hz – 38kHz
+    Impedância: 120 Ohm
+    Sensibilidade: 110dB
+    Cabo: Destacável 3m (6.3mm)
+
+[7] KZ ZSN Pro X
+  Marca: KZ
+  Preço: R$ 149,90
+  Preço Original: R$ 199,00
+  Desconto: 25%
+  Stock: 80
+  Featured: false
+  FlashDeal: true
+  Rating: 4.5 | RatingCount: 1107 | SalesCount: 780
+  Descrição:
+    Custo-benefício imbatível. O KZ ZSN Pro X usa tecnologia de driver híbrido
+    (1 dinâmico + 1 armatura balanceada) para entregar baixo potente e agudos
+    detalhados. Cabo prata banhado removível, conector 2-pin e isolamento
+    passivo de ruído. Ideal para quem busca qualidade audiofílica a preço acessível.
+  Especificações:
+    Driver: Híbrido (1 dinâmico 10mm + 1 armatura)
+    Resposta de Frequência: 7Hz – 40kHz
+    Impedância: 24 Ohm
+    Sensibilidade: 112dB
+    Cabo: Prata banhado 0.75mm (2-pin)
+    Plug: 3.5mm
+
+-----------------------------------------------------------
+CATEGORIA: mobile — "Smartphones"
+-----------------------------------------------------------
+
+[8] Samsung Galaxy S24 Ultra
+  Marca: Samsung
+  Preço: R$ 7.999,90
+  Preço Original: R$ 9.499,00
+  Desconto: 16%
+  Stock: 18
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 2341 | SalesCount: 1560
+  Descrição:
+    O mais poderoso Galaxy já criado. O S24 Ultra combina câmera de 200MP com
+    zoom óptico 10x, tela Dynamic AMOLED 2X de 6,8" com 120Hz adaptativo,
+    processador Snapdragon 8 Gen 3 e S Pen integrada. Galaxy AI transforma
+    sua produtividade com tradução em tempo real, edição de fotos por IA e
+    muito mais. Bateria de 5000mAh com carregamento rápido de 45W.
+  Especificações:
+    Tela: 6.8" Dynamic AMOLED 2X, 120Hz
+    Processador: Snapdragon 8 Gen 3
+    RAM: 12GB | Armazenamento: 256GB / 512GB
+    Câmera Principal: 200MP f/1.7
+    Câmera Frontal: 12MP
+    Bateria: 5000mAh | Carregamento: 45W
+    S Pen: Integrada
+    OS: Android 14 (One UI 6.1)
+
+[9] iPhone 15 Pro Max
+  Marca: Apple
+  Preço: R$ 9.299,90
+  Preço Original: R$ 10.999,00
+  Desconto: 15%
+  Stock: 10
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 3120 | SalesCount: 2100
+  Descrição:
+    Titanium. Tão forte. Tão leve. Tão Pro. O iPhone 15 Pro Max apresenta
+    design em titânio aeroespacial, chip A17 Pro com GPU de 6 núcleos e zoom
+    óptico 5x inédito. Camera Control físico para fotografar e gravar com
+    precisão. Tela Super Retina XDR de 6,7" com ProMotion 120Hz, Dynamic Island
+    e USB-C com velocidade USB 3.
+  Especificações:
+    Tela: 6.7" OLED Super Retina XDR, 120Hz ProMotion
+    Chip: A17 Pro (3nm)
+    RAM: 8GB | Armazenamento: 256GB / 512GB / 1TB
+    Câmera: 48MP main + 12MP ultrawide + 12MP 5x teleobjetiva
+    Câmera Frontal: 12MP TrueDepth
+    Bateria: até 29h de reprodução de vídeo
+    Porta: USB-C (USB 3)
+    OS: iOS 17
+
+[10] Motorola Edge 40 Pro
+  Marca: Motorola
+  Preço: R$ 3.499,90
+  Preço Original: R$ 4.199,00
+  Desconto: 17%
+  Stock: 22
+  Featured: false
+  FlashDeal: true
+  Rating: 4.6 | RatingCount: 543 | SalesCount: 320
+  Descrição:
+    Performance máxima, carregamento relâmpago. O Edge 40 Pro traz Snapdragon
+    8 Gen 2, tela pOLED de 6,67" com 165Hz, câmera principal de 50MP OIS e
+    carregamento sem fio de 15W + com fio de 125W (0 a 100% em menos de 20min).
+    Certificação IP68 e design premium com bordas curvas simétricas.
+  Especificações:
+    Tela: 6.67" pOLED, 165Hz
+    Processador: Snapdragon 8 Gen 2
+    RAM: 12GB | Armazenamento: 256GB
+    Câmera: 50MP OIS + 50MP ultrawide + 12MP 2x tele
+    Bateria: 4600mAh | Carregamento: 125W (com fio) / 15W (sem fio)
+    Certificação: IP68
+    OS: Android 13
+
+-----------------------------------------------------------
+CATEGORIA: mouse — "Mouses e Acessórios"
+-----------------------------------------------------------
+
+[11] Logitech MX Master 3S
+  Marca: Logitech
+  Preço: R$ 699,90
+  Preço Original: R$ 899,00
+  Desconto: 22%
+  Stock: 35
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 876 | SalesCount: 620
+  Descrição:
+    O mouse mais avançado para produtividade. O MX Master 3S combina sensor
+    de 8.000 DPI com rastreamento em vidro, scroll magnético MagSpeed ultra-rápido
+    e silencioso, e botões laterais personalizáveis via Logi Options+. Funciona
+    em até 3 dispositivos simultaneamente com Easy-Switch. Ergonômico, com
+    bateria de 70 dias e carregamento USB-C.
+  Especificações:
+    Sensor: Darkfield 8.000 DPI
+    Scroll: MagSpeed Eletromagnético
+    Conexão: USB-C / Bluetooth / Logi Bolt
+    Dispositivos: até 3 (Easy-Switch)
+    Bateria: até 70 dias
+    Compatibilidade: Windows / macOS / Linux
+
+[12] Razer DeathAdder V3 HyperSpeed
+  Marca: Razer
+  Preço: R$ 449,90
+  Preço Original: R$ 599,00
+  Desconto: 25%
+  Stock: 28
+  Featured: false
+  FlashDeal: true
+  Rating: 4.7 | RatingCount: 412 | SalesCount: 290
+  Descrição:
+    Velocidade sem fio para gaming competitivo. O DeathAdder V3 HyperSpeed
+    pesa apenas 77g e usa sensor óptico Focus X de 18.000 DPI. Latência ultrabaixa
+    com HyperSpeed Wireless, bateria de até 300 horas e design ergonômico
+    icônico. Ideal para jogadores que precisam de precisão e velocidade.
+  Especificações:
+    Sensor: Focus X 18.000 DPI
+    Peso: 77g
+    Conexão: HyperSpeed Wireless (2.4GHz) / Bluetooth
+    Bateria: até 300 horas
+    Botões: 6 programáveis
+    Switches: Ópticos (70M cliques)
+
+-----------------------------------------------------------
+CATEGORIA: printers — "Impressoras"
+-----------------------------------------------------------
+
+[13] Epson EcoTank L3250
+  Marca: Epson
+  Preço: R$ 1.199,90
+  Preço Original: R$ 1.499,00
+  Desconto: 20%
+  Stock: 15
+  Featured: false
+  FlashDeal: false
+  Rating: 4.6 | RatingCount: 732 | SalesCount: 480
+  Descrição:
+    Impressão sem cartuchos, economia máxima. A L3250 usa sistema de tanque
+    de tinta recarregável, eliminando o custo elevado de cartuchos. Impressão,
+    cópia e digitalização Wi-Fi Direct, com velocidade de até 33 ppm em preto
+    e 15 ppm colorido. Rende até 4.500 páginas preto ou 7.500 coloridas por
+    recarga. Conectividade com smartphone via Epson Smart Panel.
+  Especificações:
+    Tipo: Multifuncional Jato de Tinta
+    Tecnologia: EcoTank (tanque recarregável)
+    Velocidade: 33 ppm (preto) / 15 ppm (colorido)
+    Rendimento: 4.500 pgs (preto) / 7.500 (colorido)
+    Resolução: 5.760 x 1.440 dpi
+    Conectividade: USB / Wi-Fi / Wi-Fi Direct
+
+[14] HP LaserJet MFP M236sdw
+  Marca: HP
+  Preço: R$ 1.849,90
+  Preço Original: R$ 2.299,00
+  Desconto: 20%
+  Stock: 10
+  Featured: false
+  FlashDeal: false
+  Rating: 4.5 | RatingCount: 284 | SalesCount: 165
+  Descrição:
+    Laser compacta para home office e escritórios pequenos. A HP LaserJet M236sdw
+    imprime, copia e digitaliza com duplex automático e conexão Wi-Fi/Bluetooth.
+    Velocidade de até 29 ppm, tela de toque de 2,7" e compatível com HP Smart App
+    para impressão remota de qualquer lugar.
+  Especificações:
+    Tipo: Multifuncional Laser Monocromática
+    Velocidade: 29 ppm
+    Duplex: Automático (frente e verso)
+    Resolução: 600 x 600 dpi
+    Conectividade: USB / Wi-Fi / Bluetooth / Ethernet
+    Tela: 2.7" touchscreen
+
+-----------------------------------------------------------
+CATEGORIA: processor — "Hardware e CPUs"
+-----------------------------------------------------------
+
+[15] Intel Core i9-13900K
+  Marca: Intel
+  Preço: R$ 2.799,90
+  Preço Original: R$ 3.499,00
+  Desconto: 20%
+  Stock: 12
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 503 | SalesCount: 280
+  Descrição:
+    O processador desktop mais poderoso da 13ª geração Intel. O Core i9-13900K
+    conta com arquitetura Híbrida Performance + Eficiência, 24 núcleos (8P + 16E)
+    e até 5.8GHz em modo Turbo. Ideal para workstations de alto desempenho,
+    edição de vídeo 8K, renderização 3D e gaming de elite. Desempenho até 24%
+    superior à geração anterior.
+  Especificações:
+    Núcleos: 24 (8P + 16E) | Threads: 32
+    Frequência Base: 3.0GHz (P) / 2.2GHz (E)
+    Turbo Máximo: 5.8GHz
+    Cache: 36MB L3
+    TDP: 125W (PBP) / 253W (MTP)
+    Socket: LGA1700
+    Memória Suportada: DDR4 / DDR5
+
+[16] AMD Ryzen 9 7900X
+  Marca: AMD
+  Preço: R$ 2.299,90
+  Preço Original: R$ 2.899,00
+  Desconto: 21%
+  Stock: 9
+  Featured: false
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 318 | SalesCount: 175
+  Descrição:
+    Desempenho Zen 4 de nova geração para criadores e gamers. O Ryzen 9 7900X
+    com 12 núcleos e 24 threads opera em até 5.6GHz e usa processo TSMC 5nm.
+    Plataforma AM5 com suporte a DDR5 e PCIe 5.0, garantindo longevidade ao
+    seu setup. 30% mais rápido que a geração anterior em cargas de trabalho
+    multi-thread.
+  Especificações:
+    Núcleos: 12 | Threads: 24
+    Frequência Base: 4.7GHz | Boost: 5.6GHz
+    Cache: 64MB (L2+L3)
+    Processo: TSMC 5nm
+    TDP: 170W
+    Socket: AM5
+    Memória Suportada: DDR5
+
+-----------------------------------------------------------
+CATEGORIA: refrigerator — "Geladeiras"
+-----------------------------------------------------------
+
+[17] Samsung French Door RF22T4015B8
+  Marca: Samsung
+  Preço: R$ 8.999,90
+  Preço Original: R$ 10.999,00
+  Desconto: 18%
+  Stock: 5
+  Featured: true
+  FlashDeal: false
+  Rating: 4.7 | RatingCount: 187 | SalesCount: 94
+  Descrição:
+    Elegância e tecnologia para sua cozinha. A geladeira French Door da Samsung
+    conta com capacidade total de 524L, sistema Twin Cooling Plus para manter
+    frescor independente no freezer e na geladeira, painel digital interno,
+    dispenser de água e gelo e compatibilidade com SmartThings para controle
+    via app. Design em Inox Preto de luxo com alças integradas.
+  Especificações:
+    Capacidade: 524L (total)
+    Portas: French Door (3 portas)
+    Sistema de Resfriamento: Twin Cooling Plus
+    Dispenser: Água + Gelo
+    Eficiência Energética: A (Inverter)
+    Conectividade: Wi-Fi (SmartThings)
+    Cor: Inox Preto
+
+[18] Brastemp BRM59AK
+  Marca: Brastemp
+  Preço: R$ 4.299,90
+  Preço Original: R$ 5.199,00
+  Desconto: 17%
+  Stock: 8
+  Featured: false
+  FlashDeal: false
+  Rating: 4.5 | RatingCount: 412 | SalesCount: 230
+  Descrição:
+    Frost Free com tecnologia Turbo Air para resfriamento rápido. A Brastemp BRM59AK
+    tem 462L de capacidade, prateleiras deslizantes em vidro temperado, compartimento
+    Fast Ice para gelar bebidas em até 30 minutos e sistema de purificação de ar
+    com filtro antibacteriano. Compressor Inverter econômico classe A.
+  Especificações:
+    Capacidade: 462L
+    Tipo: Frost Free Duplex
+    Prateleiras: Vidro Temperado (deslizantes)
+    Cor: Inox
+    Compressor: Inverter
+    Eficiência Energética: A
+    Fast Ice: Sim (gelar em 30 min)
+
+-----------------------------------------------------------
+CATEGORIA: speakers — "Caixas de Som"
+-----------------------------------------------------------
+
+[19] JBL Charge 5
+  Marca: JBL
+  Preço: R$ 999,90
+  Preço Original: R$ 1.299,00
+  Desconto: 23%
+  Stock: 40
+  Featured: true
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 1543 | SalesCount: 1020
+  Descrição:
+    Potência portátil com som 360°. O JBL Charge 5 entrega 40W de puro som JBL
+    Signature Sound com graves profundos via radiadores passivos. Resistência
+    IP67 (à prova d'água e poeira), bateria de 20 horas e função de banco de
+    energia USB para carregar seus dispositivos. Conecte 2 smartphones
+    simultaneamente com PartyBoost.
+  Especificações:
+    Potência: 40W RMS
+    Resistência: IP67 (água e poeira)
+    Bateria: até 20 horas
+    Conexão: Bluetooth 5.1 / USB-C
+    Entrada Auxiliar: P2
+    PartyBoost: Sim (conecte múltiplas caixas)
+    Banco de Energia: Sim (USB-A)
+
+[20] Sonos Era 300
+  Marca: Sonos
+  Preço: R$ 3.899,90
+  Preço Original: R$ 4.499,00
+  Desconto: 13%
+  Stock: 10
+  Featured: false
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 234 | SalesCount: 120
+  Descrição:
+    O futuro do áudio doméstico. A Sonos Era 300 foi projetada para Spatial Audio
+    e Dolby Atmos, com seis drivers (incluindo dois tweeters para cima) que criam
+    uma experiência sonora tridimensional. Controle por voz (Alexa), streaming Wi-Fi
+    em multi-room e app Sonos para configuração perfeita. Design elegante para se
+    destacar em qualquer ambiente.
+  Especificações:
+    Drivers: 6 (2 tweeters frontais + 2 laterais + 2 midrange)
+    Áudio Espacial: Dolby Atmos
+    Conexão: Wi-Fi / Bluetooth / Ethernet
+    Voz: Amazon Alexa integrado
+    App: Sonos (iOS / Android)
+
+-----------------------------------------------------------
+CATEGORIA: trimmers — "Aparadores e Beleza"
+-----------------------------------------------------------
+
+[21] Philips Norelco OneBlade 360 Face
+  Marca: Philips
+  Preço: R$ 399,90
+  Preço Original: R$ 499,00
+  Desconto: 20%
+  Stock: 45
+  Featured: false
+  FlashDeal: false
+  Rating: 4.6 | RatingCount: 892 | SalesCount: 670
+  Descrição:
+    Apare, contorne e raspe qualquer tamanho de barba. O OneBlade 360 usa lâmina
+    deslizante 360° que se adapta a todos os contornos do rosto. Funciona a seco
+    e na água (IPX7), com pentes-guia para 5 comprimentos de corte. Bateria de
+    60 minutos e tecnologia dual-protect que protege sua pele de cortes.
+  Especificações:
+    Lâmina: 360° adaptável
+    Corte: a seco e na água (IPX7)
+    Bateria: 60 minutos de uso
+    Pentes-guia: 5 alturas (1mm a 9mm)
+    Carregamento: USB-C
+    Troca de Lâmina: A cada 4 meses
+
+[22] Wahl Clipper Professional Detailer
+  Marca: Wahl
+  Preço: R$ 349,90
+  Preço Original: R$ 449,00
+  Desconto: 22%
+  Stock: 30
+  Featured: false
+  FlashDeal: true
+  Rating: 4.7 | RatingCount: 621 | SalesCount: 430
+  Descrição:
+    A escolha dos barbeiros profissionais. O Wahl Detailer tem motor rotativo de
+    alta velocidade com lâminas de carbono T-blade, ideal para contornos
+    precisos, degradês e acabamentos. Grip ergonômico e leve, com 8 pentes-guia
+    inclusos. Cordon de 1.8m e voltagem bivolt automática.
+  Especificações:
+    Motor: Rotativo de alta velocidade
+    Lâminas: T-Blade carbono ajustável
+    Pentes-guia: 8 inclusos
+    Cordon: 1.8m
+    Voltagem: Bivolt automático (110-240V)
+
+-----------------------------------------------------------
+CATEGORIA: TV — "Smart TVs"
+-----------------------------------------------------------
+
+[23] LG OLED C3 65"
+  Marca: LG
+  Preço: R$ 8.499,90
+  Preço Original: R$ 10.999,00
+  Desconto: 23%
+  Stock: 6
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 1876 | SalesCount: 890
+  Descrição:
+    A melhor TV para cinema em casa. O LG OLED C3 65" oferece pixels auto-iluminados
+    com contraste infinito, preto absoluto e cores vibrantes. Processador α9 Gen6 AI
+    com upscaling 4K, suporte a Dolby Vision IQ + Dolby Atmos, 4 portas HDMI 2.1
+    para gaming 4K@120Hz e VRR, G-Sync e FreeSync Premium. WebOS 23 com acesso
+    a todos os principais streamings.
+  Especificações:
+    Tela: 65" OLED 4K UHD, 120Hz
+    Processador: α9 Gen6 AI
+    HDR: Dolby Vision IQ / HDR10 / HLG
+    Áudio: Dolby Atmos 2.2ch (60W)
+    HDMI: 4x HDMI 2.1 (4K@120Hz)
+    Gaming: G-Sync / FreeSync Premium / VRR
+    OS: WebOS 23 com ThinQ AI
+
+[24] Samsung Neo QLED QN85B 55"
+  Marca: Samsung
+  Preço: R$ 5.799,90
+  Preço Original: R$ 7.499,00
+  Desconto: 23%
+  Stock: 8
+  Featured: false
+  FlashDeal: false
+  Rating: 4.7 | RatingCount: 643 | SalesCount: 380
+  Descrição:
+    Tecnologia Mini LED para controle de luminosidade sem precedentes. A Neo QLED
+    QN85B usa 1.000 zonas de dimming para um HDR preciso com brilho de até 2.000
+    nits. Tela anti-reflexo com ângulo de visão amplo, processador Neo Quantum 4K e
+    Painel de Gaming para FPS, latência de 1ms e entrada HDMI 2.1 para consoles.
+  Especificações:
+    Tela: 55" Neo QLED 4K, 120Hz
+    Tecnologia: Mini LED Quantum Matrix
+    Brilho: até 2.000 nits
+    HDR: Quantum HDR 32x
+    HDMI: 4x (1x HDMI 2.1)
+    Gaming: 1ms / VRR / FreeSync Premium Pro
+    OS: Tizen Smart TV
+
+-----------------------------------------------------------
+CATEGORIA: watches — "Smartwatches"
+-----------------------------------------------------------
+
+[25] Apple Watch Series 9 45mm
+  Marca: Apple
+  Preço: R$ 3.799,90
+  Preço Original: R$ 4.499,00
+  Desconto: 16%
+  Stock: 20
+  Featured: true
+  FlashDeal: false
+  Rating: 4.9 | RatingCount: 2140 | SalesCount: 1540
+  Descrição:
+    Mais brilhante. Mais inteligente. Sempre Ativo. O Apple Watch Series 9 traz
+    o novo gesto Double Tap para controle sem tocar na tela, tela Always-On 2.000
+    nits (2x mais brilhante), chip S9 dual-core e rastreamento avançado de saúde:
+    sensor de oxigênio no sangue, ECG, temperatura corporal e ciclos menstruais.
+    Caixa em alumínio reciclado com pulseira Sport Loop.
+  Especificações:
+    Tela: LTPO OLED 45mm (Always-On)
+    Chip: Apple S9 SiP
+    GPS: Sim + Bússola + Altímetro
+    Saúde: SpO2 / ECG / Temp. Corporal / Frequência Cardíaca
+    Bateria: até 18 horas (36h modo baixo consumo)
+    Resistência: WR50 / IP6X
+    Compatibilidade: iPhone XS ou posterior
+
+[26] Samsung Galaxy Watch 6 Classic 47mm
+  Marca: Samsung
+  Preço: R$ 2.299,90
+  Preço Original: R$ 2.899,00
+  Desconto: 21%
+  Stock: 15
+  Featured: false
+  FlashDeal: false
+  Rating: 4.7 | RatingCount: 876 | SalesCount: 560
+  Descrição:
+    Elegância com coroa rotativa clássica e inteligência Galaxy AI. O Watch 6 Classic
+    tem moldura rotativa física para navegação intuitiva, tela Super AMOLED de 1.5",
+    monitoramento avançado de saúde (BIA para composição corporal, pressão arterial,
+    ECG) e bateria de 44h. Wear OS com One UI Watch 5 e integração total com Galaxy.
+  Especificações:
+    Tela: 1.5" Super AMOLED, 60Hz
+    Processador: Exynos W930 (Dual-core 1.4GHz)
+    RAM: 2GB | Armazenamento: 16GB
+    Saúde: BIA / ECG / SpO2 / Pressão Arterial
+    Bateria: 44h (GPS ativo: 21h)
+    GPS: Sim (L1/L5)
+    OS: Wear OS + One UI Watch 5
+
+[27] Garmin Forerunner 965
+  Marca: Garmin
+  Preço: R$ 4.199,90
+  Preço Original: R$ 4.999,00
+  Desconto: 16%
+  Stock: 8
+  Featured: false
+  FlashDeal: false
+  Rating: 4.8 | RatingCount: 432 | SalesCount: 245
+  Descrição:
+    O GPS premium para atletas de alto rendimento. O Forerunner 965 tem tela AMOLED
+    de 1.4" sempre ativa, GPS de dupla frequência para precisão máxima, análises
+    avançadas de corrida e triathlon, Body Battery, HRV Status e até 31 dias de
+    bateria no modo smartwatch (6h com GPS AMOLED). Mapas coloridos pré-instalados
+    e pagamentos Garmin Pay.
+  Especificações:
+    Tela: 1.4" AMOLED Always-On
+    GPS: Multi-banda + Multi-GNSS
+    Bateria: até 31 dias (smartwatch) / 6h (GPS+AMOLED)
+    Esportes: 30+ modos de atividade
+    Saúde: HRV / SpO2 / Body Battery / Stress
+    Pagamentos: Garmin Pay (NFC)
+    Resistência: 5 ATM
+
+-----------------------------------------------------------
+BANNERS — TEXTOS SUGERIDOS
+-----------------------------------------------------------
+
+Banner 1 — Smartphones em Destaque:
+  Título: "Smartphones que Transformam o Seu Dia"
+  Subtítulo: "Galaxy S24 Ultra, iPhone 15 Pro e muito mais com até 20% OFF
+  e frete grátis para compras acima de R$ 150."
+
+Banner 2 — Audio e Fones:
+  Título: "Som que Você Sente"
+  Subtítulo: "AirPods Pro, Buds2 Pro e headphones premium com as
+  melhores condições de pagamento: 12x sem juros."
+
+Banner 3 — Smart TVs:
+  Título: "Cinema em Casa, do Jeito Certo"
+  Subtítulo: "LG OLED, Samsung Neo QLED — imagem perfeita e áudio
+  Dolby Atmos para uma experiência cinematográfica real."
+
+Banner 4 — Black Friday Flash:
+  Título: "Flash Sale: 24h de Descontos Imperdíveis"
+  Subtítulo: "Aproveite até 25% OFF em produtos selecionados. Oferta
+  limitada, corra e garanta o seu!"
+
+Banner 5 — Wearables e Smartwatches:
+  Título: "Tecnologia no Seu Pulso"
+  Subtítulo: "Apple Watch, Galaxy Watch e Garmin — monitore sua saúde,
+  seja notificado e pague com o pulso, em qualquer lugar."
+
+-----------------------------------------------------------
+CUPONS SUGERIDOS (já configurados no código)
+-----------------------------------------------------------
+
+  OLLIE10    → 10% de desconto em qualquer compra
+  BLACK20    → 20% de desconto (ação promocional)
+  FRETEGRATIS → Frete grátis em qualquer valor
+
+===========================================================
+  FIM DO DOCUMENTO
+===========================================================

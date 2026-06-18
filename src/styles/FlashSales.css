@@ -1,0 +1,62 @@
+.flash-sales-section {
+  background: linear-gradient(135deg, hsl(350, 89%, 60%), hsl(14, 95%, 53%));
+  border-radius: var(--radius-md);
+  padding: 24px;
+  color: white;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.flash-sales-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.flash-sales-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.flash-sales-icon {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.timer-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.timer-box {
+  background-color: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.flash-products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
